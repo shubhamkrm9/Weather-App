@@ -1,0 +1,113 @@
+/* Basic Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* background: linear-gradient(135deg, #727ded86, #9689f0bc); */
+    background: url("952.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    
+}
+
+/* Main App Container */
+.weather-app {
+    width: 90%;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.weather-app h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#city-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+}
+
+#city-input::placeholder {
+    color: #f0efef;
+}
+
+#search-btn {
+    border: none;
+    outline: none;
+    background: #00feba;
+    color: #5b548a;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    cursor: pointer;
+    transition: background 0.3s ease, box-shadow 0.3s ease; /* Added box-shadow to transition */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#search-btn:hover {
+    background: #0bffc2;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Weather Info Display */
+.weather-info {
+    margin-top: 30px;
+    display: none; /* Initially hidden, to be shown with JS */
+}
+
+#city-name {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+#temperature {
+    font-size: 4rem;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+#weather-icon {
+    width: 120px;
+    margin: 10px 0;
+}
+
+#description {
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-transform: capitalize;
+}
